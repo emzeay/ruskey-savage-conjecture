@@ -2,13 +2,13 @@
 
 **[Conjecture (Ruskey and Savage, 1993).](https://doi.org/10.1137/0406012)** For every $n \ge 2$, every matching in the hypercube $Q_n$ extends to a Hamilton cycle.
 
-## Results in this repository
+## Related results
 
 | Result | Dimensions | What is guaranteed |
 | --- | --- | --- |
-| [Fractional extension](fractional-extension.md) | $n \ge 2$ | On the original cube, every prescribed edge has weight one, every vertex has weighted degree two, and every nontrivial cut has weight at least two. All edge weights can be chosen as multiples of $1/2^{n-2}$ in $[0,1]$. |
-| [One extra direction](diagonal-augmentation.md) | $n \ge 2$ | Fix two coordinates and allow a step that flips both at once. Every matching of the enlarged graph extends to a Hamilton cycle. Even when the prescribed pairs are arbitrary disjoint vertex pairs, every additional edge needed to complete the cycle can be chosen from the enlarged graph. |
-| [One diagonal per square](adaptive-diagonals.md) | $n \ge 2$ | Fix two coordinates to partition the cube into squares. Every ordinary cube matching extends to a Hamilton cycle using at most one diagonal per square. The choice of diagonals may depend on the matching. |
+| [Fractional extension](results/fractional-extension.md) | $n \ge 2$ | On the original cube, every prescribed edge has weight one, every vertex has weighted degree two, and every nontrivial cut has weight at least two. All edge weights can be chosen as multiples of $1/2^{n-2}$ in $[0,1]$. |
+| [One extra direction](results/diagonal-augmentation.md) | $n \ge 2$ | Fix two coordinates and allow a step that flips both at once. Every matching of the enlarged graph extends to a Hamilton cycle. Even when the prescribed pairs are arbitrary disjoint vertex pairs, every additional edge needed to complete the cycle can be chosen from the enlarged graph. |
+| [One diagonal per square](results/adaptive-diagonals.md) | $n \ge 2$ | Fix two coordinates to partition the cube into squares. Every ordinary cube matching extends to a Hamilton cycle using at most one diagonal per square. The choice of diagonals may depend on the matching. |
 
 ## Previously posted results in separate repositories
 
