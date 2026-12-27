@@ -1,0 +1,42 @@
+Q3 OK
+H=0001 z=0002 g=0 nr=68 all=135135 bad=51 example 2f 3d 45 67 89 ab ce
+H=0001 z=0080 g=0 nr=48 all=135135 bad=53 example 1f 23 45 68 9e ab cd
+H=0016 z=0200 g=1 nr=72 all=10395 bad=3 example 08 3b 5d 6e 7f ac
+H=0016 z=8000 g=1 nr=66 all=10395 bad=3 example 08 3b 5d 6e 7c 9a
+mode=0 w=0 types=510 tests=2550 nodes=2752 active=0 nontriv=0 survivors=0
+mode=1 w=0 types=789 tests=6947 nodes=316611 active=0 nontriv=0 survivors=0
+mode=2 w=0 types=270 tests=3064 nodes=1106 active=0 nontriv=0 survivors=0
+mode=3 w=15 types=3 tests=15 nodes=156 active=0 nontriv=0 survivors=0
+mode=3 w=13 types=18 tests=90 nodes=254 active=0 nontriv=0 survivors=0
+mode=3 w=11 types=81 tests=405 nodes=1693 active=0 nontriv=0 survivors=0
+mode=3 w=9 types=170 tests=850 nodes=5691 active=0 nontriv=0 survivors=0
+H=02282882 n=4 survivors=1760
+H=80282882 n=4 survivors=2866
+H=82282880 n=4 survivors=420
+mode=3 w=7 types=170 tests=847 nodes=61697 active=16712 nontriv=3 survivors=5046
+H=00082882 n=4 survivors=10754
+H=80002882 n=4 survivors=31422
+H=80080882 n=4 survivors=4086
+H=80082082 n=4 survivors=7710
+H=00282802 n=4 survivors=2076
+H=00282880 n=4 survivors=4728
+H=80082880 n=4 survivors=4329
+H=80282800 n=4 survivors=912
+mode=3 w=5 types=81 tests=397 nodes=483367 active=123913 nontriv=8 survivors=66017
+H=00000016 n=6 survivors=2
+H=00000016 n=6 survivors=2
+H=00000016 n=6 survivors=2
+H=00000882 n=4 survivors=42137
+H=00000882 n=5 survivors=19206
+H=00000882 n=5 survivors=19206
+H=80000082 n=4 survivors=84170
+H=80000082 n=4 survivors=36242
+H=80000082 n=6 survivors=35818
+H=00082002 n=4 survivors=48212
+H=00000890 n=5 survivors=4
+H=00002880 n=4 survivors=13515
+H=00002880 n=4 survivors=13515
+H=00002880 n=4 survivors=13515
+H=00010880 n=6 survivors=9
+mode=3 w=3 types=54 tests=278 nodes=11809847 active=334924 nontriv=29 survivors=2154019
+Q5 OK
