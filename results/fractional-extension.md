@@ -57,3 +57,5 @@ The average is therefore at least two on every nontrivial cut. Averaging introdu
 ## Why taking the average matters
 
 For a prescribed rung, $Z$ omits it and $D$ uses it twice. Their average gives precisely the required weight. Similarly, each construction supplies the cut weight the other can lack. The proof does not give a way to round the average to a Hamilton cycle.
+
+The [bounded-list theorem](cut-surplus.md) gives another solution to these constraints. It averages a constant number of spanning cycle covers, so the denominator can be bounded independently of $n$. The individual covers may still have several components.
