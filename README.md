@@ -26,6 +26,8 @@
 
 These are AI-assisted mathematical arguments. The proofs here have undergone some AI review and selected computational checks, but they have received neither independent human expert review nor complete formal verification.
 
-## License
+## Attribution and license
+
+Maung Aung (ORCID: [0009-0004-8832-8728](https://orcid.org/0009-0004-8832-8728))
 
 Source and documentation are licensed under the [Apache License, Version 2.0](LICENSE).
