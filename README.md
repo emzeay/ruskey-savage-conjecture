@@ -24,7 +24,9 @@
 
 ## Status of results
 
-These are AI-assisted mathematical arguments. The proofs here have undergone some AI review and selected computational checks, but they have received neither independent human expert review nor complete formal verification.
+These preliminary arguments were generated with substantial AI assistance and are being shared early in the interest of open research. They have undergone some AI review and selected computational checks, but have received neither independent human expert review nor complete formal verification.
+
+Citations and attribution to prior work may be incomplete. No claim of originality is intended for previously established results or techniques. Corrections, additional references, and suggestions for improving the exposition are all welcome.
 
 ## Attribution and license
 
