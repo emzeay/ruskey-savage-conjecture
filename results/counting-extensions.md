@@ -6,6 +6,10 @@ Let $Q_n$ be the graph on binary strings of length $n\ge2$ with edges between st
 
 Let $F(M)$ count simple spanning cycle covers (2-factors) containing $M$, and let $C(M)$ count those covers consisting of a single cycle. We count edge sets in the labelled cube, with no choice of starting point or orientation. Logs are natural unless the base is shown.
 
+<a id="threshold-update"></a>
+
+> **Update on the numerical threshold (preliminary).** For the strict comparison $C(M)<\min_{P\text{ perfect}} C(P)$ alone, a separate computer-assisted argument gives a candidate sufficient threshold of **23,000** for maximal nonperfect $M$. It combines a weighted upper bound on a 112-coordinate construction with a stronger uniform lower bound for perfect matchings. The proof and computational certificates for this improvement are not included here. It does not establish $C(M)\ge1$ for that witness. Theorem 1 below retains the explicit Hamilton cycle and the proof at 200,000. Neither threshold is claimed to be the first dimension of separation.
+
 **Theorem 1 (separation).** For every $n\ge200{,}000$ there is a maximal nonperfect matching $M$ in $Q_n$ such that
 
 $$
